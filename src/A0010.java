@@ -24,8 +24,36 @@ public class A0010 {
 
 
 
-//public class Main {
-//    public static void main(String[] args) throws Exception {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 //
 //        String[] parts = in.readLine().split(" ");
 //        double A = Double.parseDouble(parts[0]);
@@ -39,7 +67,7 @@ public class A0010 {
 //        for (int x = -100; x <= 100; x++) {
 //            double val = A * x * x * x + B * x * x + C * x + D;
 //
-//            if (Math.abs(val) < 1e-9) {
+//            if (Math.abs(val)) {
 //                boolean already = false;
 //                for (int i = 0; i < count; i++) {
 //                    if (roots[i] == x) {
@@ -64,9 +92,7 @@ public class A0010 {
 //        }
 //
 //        for (int i = 0; i < count; i++) {
-//            out.print(roots[i] + " ");
-//        }
 //
-//        out.close();
+//        }
 //    }
 //}

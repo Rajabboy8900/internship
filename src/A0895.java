@@ -49,6 +49,5 @@ public class A0895 {
         } else if (prime_diagonal_o || second_diagonal_o) {
             System.out.println("Lose");
         } else System.out.println("Draw");
-
     }
 }
