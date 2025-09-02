@@ -17,11 +17,11 @@ public class A0759 {
         Arrays.sort(a);
 
         int sum = 0;
-        int count = 0;
+        int count = 1;
 
-        for (int i = N - 1; i >= 0 && count <= 0; i--) {
+        for (int i = N - 1; i >= 0 && count <= M; i--) {
             if (a[i] > 0) {
-                a[i] += sum;
+                sum += a[i];
                 count++;
             } else {
                 break;
