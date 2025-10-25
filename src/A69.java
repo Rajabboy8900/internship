@@ -1,0 +1,1 @@
+import java.util.Scanner;public class A69{public static void main(String[]args){Scanner d=new Scanner(System.in);double n=d.nextInt(),c=d.nextInt();System.out.print((c/(2*Math.sin(Math.toRadians((360.0/n)/2)))-c/(2*Math.tan(Math.toRadians((360.0/n)/2))))<=1?"YES":"NO");}}
